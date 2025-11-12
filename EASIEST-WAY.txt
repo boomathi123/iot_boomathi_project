@@ -1,0 +1,45 @@
+═══════════════════════════════════════════════════════════
+  EASIEST WAY TO DO STEP 3
+═══════════════════════════════════════════════════════════
+
+METHOD 1: Copy-Paste Path (FASTEST!)
+
+1. Copy this line (select it and press Ctrl+C):
+   C:\Users\aruls\OneDrive\Pictures\Documents\bloom-insight-portal-main
+
+2. In VS Code, click: File → Open Folder...
+
+3. A window opens - look at the TOP of this window
+   You'll see an address bar (shows where you are)
+
+4. Click INSIDE the address bar
+
+5. Press Ctrl+V to paste the path
+
+6. Press Enter
+
+7. Click "Select Folder" button (bottom-right)
+
+DONE! ✅
+
+═══════════════════════════════════════════════════════════
+
+METHOD 2: Click Through Folders
+
+1. Click: File → Open Folder...
+
+2. In the window that opens:
+   - Double-click "This PC" (left side)
+   - Double-click "Local Disk (C:)" or "C:"
+   - Double-click "Users"
+   - Double-click "aruls"
+   - Double-click "OneDrive"
+   - Double-click "Pictures"
+   - Double-click "Documents"
+   - Click once on "bloom-insight-portal-main"
+   - Click "Select Folder" button
+
+DONE! ✅
+
+═══════════════════════════════════════════════════════════
+

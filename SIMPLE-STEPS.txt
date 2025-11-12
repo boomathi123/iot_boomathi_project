@@ -1,0 +1,30 @@
+═══════════════════════════════════════════════════════════
+  SIMPLE STEPS TO FIX THE ERROR
+═══════════════════════════════════════════════════════════
+
+STEP 1: Close VS Code
+   → Click File → Exit
+   → Or press Alt + F4
+
+STEP 2: Open VS Code Again
+
+STEP 3: Open Your Project Folder
+   → Click File → Open Folder...
+   → Go to: C:\Users\aruls\OneDrive\Pictures\Documents\bloom-insight-portal-main
+   → Click "Select Folder"
+
+STEP 4: Open Terminal
+   → Press Ctrl + ` (backtick key, above Tab)
+
+STEP 5: Check You're in Right Place
+   → Type: pwd
+   → Should show your project path
+
+STEP 6: Run the Project
+   → Type: npm run dev
+   → Press Enter
+
+═══════════════════════════════════════════════════════════
+  THAT'S IT! Server will start on http://localhost:8080
+═══════════════════════════════════════════════════════════
+
